@@ -1,0 +1,3 @@
+﻿User-agent: *
+Allow: /
+Sitemap: https://guisinnhd.github.io/kofminewiki/sitemap.xml
